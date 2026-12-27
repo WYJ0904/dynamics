@@ -4,7 +4,7 @@ Minecraft 单人世界的结构失效、冲击波与碎块效果。
 
 Structural failure, impact waves and debris for Minecraft single-player.
 
-[官网](https://www.thewyj.uk/) · [GitHub](https://github.com/WYJ0904/dynamics) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
+[官网](https://thewyj.uk/) · [GitHub](https://github.com/WYJ0904/dynamics) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
 
 ## 使用与验证
 
