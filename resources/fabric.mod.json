@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "dynamics", "version": "1.0.0",
+  "name": "Dynamics", "description": "Local structural failure, impact waves and cinematic rubble for singleplayer.",
+  "environment": "client", "entrypoints": {"client": ["dynamics.Dynamics"]},
+  "mixins": ["dynamics.mixins.json"],
+  "depends": {"fabricloader": ">=0.20.1", "java": ">=25", "minecraft": "26.4.1", "fabric-api": ">=0.170.0"}
+}
